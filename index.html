@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>新年快乐 ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700;900&family=Ma+Shan+Zheng&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- 开场区 -->
+    <section class="hero" id="hero">
+        <canvas id="particles-canvas"></canvas>
+        <div class="hero-content">
+            <div class="hero-subtitle fade-in">致 我的小狗（跟紧主人的步伐）</div>
+            <h1 class="hero-title fade-in delay-1">新年快乐</h1>
+            <div class="hero-year fade-in delay-2">2026</div>
+            <div class="scroll-hint fade-in delay-3">
+                <span>向下滑动</span>
+                <div class="scroll-arrow"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 照片故事区 -->
+    <section class="photo-section" id="photo-1">
+        <div class="photo-wrapper">
+            <div class="photo-frame reveal-left">
+                <img src="photos/1.jpg" alt="我们的故事" loading="lazy">
+            </div>
+            <div class="photo-caption reveal-right">
+                <span class="caption-number">01</span>
+                <p>小狗之手 ✨</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="photo-section" id="photo-2">
+        <div class="photo-wrapper reverse">
+            <div class="photo-frame reveal-right">
+                <img src="photos/2.jpg" alt="我们的故事" loading="lazy">
+            </div>
+            <div class="photo-caption reveal-left">
+                <span class="caption-number">02</span>
+                <p>无敌烤肉！ 💕</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="photo-section" id="photo-3">
+        <div class="photo-wrapper">
+            <div class="photo-frame reveal-left">
+                <img src="photos/3.jpg" alt="我们的故事" loading="lazy">
+            </div>
+            <div class="photo-caption reveal-right">
+                <span class="caption-number">03</span>
+                <p>可爱的漫画风 🌸</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="photo-section" id="photo-4">
+        <div class="photo-wrapper reverse">
+            <div class="photo-frame reveal-right">
+                <img src="photos/4.jpg" alt="我们的故事" loading="lazy">
+            </div>
+            <div class="photo-caption reveal-left">
+                <span class="caption-number">04</span>
+                <p>风衣大耳坠的宝宝 🌈</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="photo-section" id="photo-5">
+        <div class="photo-wrapper">
+            <div class="photo-frame reveal-left">
+                <img src="photos/5.jpg" alt="我们的故事" loading="lazy">
+            </div>
+            <div class="photo-caption reveal-right">
+                <span class="caption-number">05</span>
+                <p>鸡爪煲！！ 📸</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="photo-section" id="photo-6">
+        <div class="photo-wrapper reverse">
+            <div class="photo-frame reveal-right">
+                <img src="photos/6.jpg" alt="我们的故事" loading="lazy">
+            </div>
+            <div class="photo-caption reveal-left">
+                <span class="caption-number">06</span>
+                <p>熟悉的金黄的电梯❤️</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 祝福区 -->
+    <section class="blessing-section" id="blessing">
+        <div class="blessing-bg-ornament ornament-left"></div>
+        <div class="blessing-bg-ornament ornament-right"></div>
+        <div class="blessing-content">
+            <div class="blessing-icon">🏮</div>
+            <h2 class="blessing-title" id="blessing-title"></h2>
+            <div class="blessing-divider"></div>
+            <p class="blessing-text" id="blessing-text"></p>
+            <div class="blessing-signature">—— 你最爱的主人</div>
+        </div>
+    </section>
+
+    <!-- 烟花区 -->
+    <section class="fireworks-section" id="fireworks">
+        <canvas id="fireworks-canvas"></canvas>
+        <div class="fireworks-text">
+            <h2 class="final-wish fade-in">愿新的一年</h2>
+            <h1 class="final-title fade-in delay-1">我们继续幸福下去 💖</h1>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
